@@ -19,6 +19,12 @@ https://github.com/arnaudhe/python-scope/tree/master
 
 ***
 
+https://learn.sparkfun.com/tutorials/graph-sensor-data-with-python-and-matplotlib/introduction
+* Describes how to use Matplotlib and 'animate' to do real-time plotting
+* DG - looks like this can work, but unclear if it has appropriate interactivity/GUI features
+
+***
+
 https://github.com/dgallichan/matlab-serialScope
 * So I've made something that kind-of works in MATLAB already
 * Rather 'glitchy' in terms of missing data 
